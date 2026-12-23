@@ -1,8 +1,8 @@
 {
- "version": "0.2.0",
- "file": "DragSim-Launcher-Update-0.2.0.exe",
- "sha512": "43780b42a9a77c5a3f610e1c96de49eed7465e8b3ab570deab10cd6f77bff6e0bac2134aa3a5c2dd559a5e94f4cea2cb3bf927dd395e67f47a501dd489a0cce4",
- "size": 3225000,
- "notes": "First public release.",
- "signature": "m7JsV/geCUO4yjDjZyMTuVWZVX3RjuyB5VAmFJfUt/0Rmj6PDRDZZ7WiGpXF7x+jQo9v9zPI0W4ktUM6iQLGBg=="
+ "version": "0.3.0",
+ "file": "DragSim-Launcher-Update-0.3.0.exe",
+ "sha512": "8632f5c53672fd62ee0ac781d7cbddf5391da3206d64565005570fe0d5585d5a697141b0f624aecad7eb1d72a595e326de184a2f8c14bbf4afd08b57b385e778",
+ "size": 3295737,
+ "notes": "0.3.0: new logo, in-app sign-in, always-on DragSim pack, live player count, smoother interface.",
+ "signature": "5JHYlNKbxl9uz2f6g4+mQqrrkJczbLft9xFUYBiyk3+ZnpTfdrxeVVJl4gZomHxoIgZIC29aysbSOL3afnm+AQ=="
 }
