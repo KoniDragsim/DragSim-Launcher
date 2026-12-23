@@ -21,6 +21,7 @@ One click to play, with mods, texture packs and shaders already set up for you.
 - **Presets** — ready-made setups (Normal, Max FPS, Pretty), or make your own.
 - **Mods built in** — Sodium and more for FPS, a minimap, Zenith, and others you can switch on and off.
 - **Texture packs built in** — Koni's Pack and the Furfsim colours, ready to go.
+- **Share with friends** — send a preset as one short code.
 - **Always up to date** — new versions install themselves.
 
 ## How to install

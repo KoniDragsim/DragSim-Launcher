@@ -1,8 +1,8 @@
 {
- "version": "0.3.1",
- "file": "DragSim-Launcher-Update-0.3.1.exe",
- "sha512": "1196e2d962cd8fb42e4f745b436b421bbc97e98ea427ca9e7475bd9b47655bb9b171f60194bcc0f09a455a2259c028ae5914267f4d3bfd371285778c8166be24",
- "size": 3292212,
- "notes": "One sign-in button, new logo everywhere, faster joining, sign-in fixes.",
- "signature": "n5xv2roL8I+YrSQWTKv4L/XvdNznRgLDKHSSJyQ5iRBwofGF3PcekdM6wZ1GXtQKX6fOMFC+/4HtKKw3WKJlDw=="
+ "version": "0.4.0",
+ "file": "DragSim-Launcher-Update-0.4.0.exe",
+ "sha512": "d72119be0286119dc5953ce195378480b1eda7779bd846c20f07b380d27fbd0ec32b8eb1288a1e31b3e2a75d14b11587ba516a1ab0804877c341d0a408073f34",
+ "size": 3367867,
+ "notes": "Safer updates, a starting screen, preset codes, simpler mods and a new logo.",
+ "signature": "5e3Ho/8JLKWJicus9cVcMSrX7kURxtCB+PZSi/GFxMAIn7meweQU/XMaw2B6OqRZLferuWKJFkbkaegHRt7lCA=="
 }
