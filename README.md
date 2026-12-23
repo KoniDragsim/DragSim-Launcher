@@ -7,7 +7,9 @@
 **The custom launcher for the DragSim Minecraft server.**
 One click to play, with mods, texture packs and shaders already set up for you.
 
-### ⬇ [Download for Windows](https://github.com/KoniDragsim/dragsim-updates/raw/main/DragSim-Launcher-Setup.exe)
+### ⬇ [Download for Windows](https://github.com/KoniDragsim/DragSim-Launcher/releases/latest/download/DragSim-Launcher-Setup.exe)
+
+<sub>or see every version on the <a href="https://github.com/KoniDragsim/DragSim-Launcher/releases">Releases page</a></sub>
 
 </div>
 
@@ -15,7 +17,7 @@ One click to play, with mods, texture packs and shaders already set up for you.
 
 ## What it does
 
-- **Play in one click** — launches Minecraft and joins DragSim for you.
+- **Play in one click** — launches Minecraft and joins DragSim for you, straight past the menu.
 - **Presets** — ready-made setups (Normal, Max FPS, Pretty), or make your own.
 - **Mods built in** — Sodium and more for FPS, a minimap, Zenith, and others you can switch on and off.
 - **Texture packs built in** — Koni's Pack and the Furfsim colours, ready to go.
