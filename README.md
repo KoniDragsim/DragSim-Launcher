@@ -7,7 +7,7 @@
 **The custom launcher for the DragSim Minecraft server.**
 One click to play, with mods, texture packs and shaders already set up for you.
 
-### ⬇ [Download for Windows](https://github.com/KoniDragsim/dragsim-updates/releases/latest/download/DragSim-Launcher-Setup.exe)
+### ⬇ [Download for Windows](https://github.com/KoniDragsim/dragsim-updates/raw/main/DragSim-Launcher-Setup.exe)
 
 </div>
 
