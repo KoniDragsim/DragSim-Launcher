@@ -1,8 +1,8 @@
 {
- "version": "0.5.0",
- "file": "DragSim-Launcher-Update-0.5.0.exe",
- "sha512": "ad5d32ec8386374bf4a3535cfdd22beb4d94fa3e7f2d601000f8c2e63eeb1b00b4e09df496831cb751d706e4a96d03274f4f2f73b22579d8c142b471aa1745c9",
- "size": 3460990,
- "notes": "New look, a much faster start, and the newest Zenith as soon as the launcher opens",
- "signature": "ib9db7LV+KhQPr37EzEhEcNiMddw3QURSBZtEbyCYmkhv/O2evmDUUNJRG61LdKOpahP5Go+I3CaBdp4KRQ/Bw=="
+ "version": "0.5.1",
+ "file": "DragSim-Launcher-Update-0.5.1.exe",
+ "sha512": "89d2104f5672b30365ebeb7fe5a4986ec67ba2087bafd085f0224d376765a7bb324616cd586fb358771f4749f89d026923c2ba9f359d0fd92d8ec7ba8a551d71",
+ "size": 3601771,
+ "notes": "Tidy Mods page, new presets, Konis Diana Mod, and mods that update themselves",
+ "signature": "kKOfT0m/lCFY8dqf8M2sVOuHgVNBzuWxlwl7qnEhRjmK54L0EhNx7i6OlDKoa3/R+x0zAEDSV6EKu4UK/G6EBQ=="
 }
